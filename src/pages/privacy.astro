@@ -8,7 +8,7 @@ import Base from "../layouts/Base.astro";
 /* Amazon アソシエイトの一文（規約で表示が必要）は、src/lib/affiliate.mjs の AMAZON_TAG を入れると「広告について」に出る */
 ---
 
-<Base title="プライバシーポリシー" path="/privacy/" description="枚方pedia のプライバシーポリシー。Google アナリティクスによるアクセス解析、地図を表示したときの通信、広告、お問い合わせの扱い。">
+<Base title="プライバシーポリシー" path="/privacy/" description="枚方pedia のプライバシーポリシー。Google アナリティクスと Cloudflare Web Analytics によるアクセス解析、地図を表示したときの通信、広告、お問い合わせの扱い。">
   <article class="entry">
     <header class="entry-header">
       <h1>プライバシーポリシー</h1>
@@ -27,6 +27,12 @@ import Base from "../layouts/Base.astro";
       <p>
         Cookie はブラウザの設定で無効にできます。Google によるデータの使われ方は、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google のサービスを使うサイトやアプリから収集した情報の Google による使用</a>をご覧ください。
       </p>
+      <p>
+        あわせて、Cloudflare によるアクセス解析ツール「Cloudflare Web Analytics」も使っています。ページを開くと、Cloudflare のサーバー（static.cloudflareinsights.com）から計測用のスクリプトを読み込み、開いたページの URL、リンク元（リファラー）、ブラウザの種類、ページの表示にかかった時間などを Cloudflare に送ります。Cookie やブラウザの保存領域は使わず、個人を特定するものではありません。詳しくは <a href="https://www.cloudflare.com/ja-jp/web-analytics/">Cloudflare Web Analytics</a> と <a href="https://www.cloudflare.com/ja-jp/privacypolicy/">Cloudflare のプライバシーポリシー</a>をご覧ください。
+      </p>
+      <p>
+        また、このサイトは Cloudflare を通して配信しています。ページを開くと、IP アドレスなどのふつうのアクセスの情報が Cloudflare のサーバーを通ります。
+      </p>
 
       <h2>地図</h2>
       <p>
@@ -44,7 +50,7 @@ import Base from "../layouts/Base.astro";
 
       <h2>改定</h2>
       <p>このポリシーは、必要に応じて変えることがあります。変えたときは、このページで知らせます。</p>
-      <p>2026年11月6日 制定</p>
+      <p>2026年11月6日 制定<br />2026年12月6日 改定（Cloudflare Web Analytics と、Cloudflare を通した配信のことを書き足し）</p>
     </div>
   </article>
 </Base>
